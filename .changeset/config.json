@@ -3,7 +3,7 @@
   "changelog": [
     "@changesets/changelog-github",
     {
-      "repo": "themesberg/flowbite-icons"
+      "repo": "bergside/flowbite-icons"
     }
   ],
   "commit": false,
