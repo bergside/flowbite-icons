@@ -1,24 +1,17 @@
-<p>
-    <a href="https://flowbite.com" >
-      <img alt="Flowbite Icons - Free and open-source SVG icons" width="350" src="https://flowbite.s3.amazonaws.com/github/flowbite-icons-logo-github.png">
-    </a><br>
-    Free and open-source collection of over 430+ SVG icons built for Tailwind CSS and Figma
-</p>
+[![Flowbite Icons](./.github/assets/cover.png)](https://flowbite.com/icons/)
+
+Over 750 free and open-source SVG icons in outline and solid styles for Tailwind CSS and Figma.
 
 <p>
     <a href="https://discord.com/invite/4eeurUVvTy"><img src="https://img.shields.io/discord/902911619032576090?color=%237289da&label=Discord" alt="Discord"></a>
-<!--     <a href="https://www.npmjs.com/package/flowbite"><img src="https://img.shields.io/npm/dt/flowbite.svg" alt="Total Downloads"></a> -->
-<!--     <a href="https://github.com/themesberg/flowbite/releases"><img src="https://img.shields.io/npm/v/flowbite.svg" alt="Latest Release"></a> -->
-    <a href="https://flowbite.com/docs/getting-started/license/"><img src="https://img.shields.io/badge/license-MIT-blue" alt="Licenese"></a>
+    <a href="./LICENSE"><img src="https://img.shields.io/badge/license-MIT-blue" alt="MIT license"></a>
 </p>
 
 ## Getting started
 
 The quickest way of you can start using these icons is by going to the [Flowbite Icons](https://flowbite.com/icons/) page and copy-paste the icons as raw SVG or JSX (React) by selecting the "copy as" option. You can also configure the icon size and stroke width via our custom interface.
 
-<a href="https://flowbite.com/icons/">
-  <img src="https://flowbite.s3.amazonaws.com/github/flowbite-icons-github.png" alt="Flowbite Icons"/>
-</a>
+[![Browse Flowbite Icons, filter by style and category, and copy SVG or JSX](./.github/assets/preview.png)](https://flowbite.com/icons/)
 
 ## Basic usage
 
@@ -160,7 +153,7 @@ If you want to support this project you can consider purchasing the pro version 
 
 If you need help or just want to discuss about the library join the community on Github:
 
-⌨️ [Discuss about Flowbite on GitHub](https://github.com/themesberg/flowbite/discussions)
+⌨️ [Discuss Flowbite on GitHub](https://github.com/bergside/flowbite/discussions)
 
 For casual chatting with others using the library:
 
